@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.46.7"
+  version: "2.47.0"
 
 package:
   name: spicetify-cli
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/spicetify/spicetify-cli/archive/v${{ version }}.tar.gz
-  sha256: b6609b1f62cd2ee6bd8a6c4512d010f9ef041a219ae615cfa1d2c0904bb74729
+  sha256: 35863369febfcf8bde5f880fecd5c58e8ccb42e9466206e11e25bc65059f3d40
 
 build:
   number: 0
